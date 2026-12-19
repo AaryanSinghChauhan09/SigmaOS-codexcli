@@ -1,6 +1,6 @@
 ---
 name: sigmaos-codexcli-maintenance
-description: Maintain SigmaOS-codexcli (system): OpenAI Codex CLI integration for SigmaOS
+description: "Maintain SigmaOS-codexcli (system): OpenAI Codex CLI integration for SigmaOS"
 ---
 
 # SigmaOS-codexcli Maintenance & Parity Skill
